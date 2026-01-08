@@ -9,9 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "image-trace-loader": "^1.0.2",
+    "imagemin-optipng": "^8.0.0",
+    "imagemin-svgo": "^11.0.1",
+    "jimp": "^1.6.0",
+    "lqip-loader": "^2.2.1",
     "next": "16.0.10",
+    "next-compose-plugins": "^2.2.1",
+    "next-images": "^1.8.5",
+    "next-optimized-images": "^2.6.2",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "responsive-loader": "^3.1.2",
+    "svg-sprite-loader": "^6.0.11",
+    "webp-loader": "^0.6.0"
   },
   "devDependencies": {
     "babel-plugin-react-compiler": "1.0.0",
